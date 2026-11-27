@@ -5,14 +5,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Choose your language</title>
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
   <main>
     <h1>Choose your language / Choisissez votre langue</h1>
-    <ul>
-      <li><a href="/fr/" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'">Accueil en français</a></li>
-      <li><a href="/en/" onclick="document.cookie = 'nf_lang=en; path=/; SameSite=Strict'">Home in English</a></li>
+    <ul class="language-options">
+      <li><a class="language-switch__link" href="/fr/" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'"><span class="language-switch__icon" aria-hidden="true">🌐</span>Accueil en français</a></li>
+      <li><a class="language-switch__link" href="/en/" onclick="document.cookie = 'nf_lang=en; path=/; SameSite=Strict'"><span class="language-switch__icon" aria-hidden="true">🌐</span>Home in English</a></li>
     </ul>
   </main>
 </body>
