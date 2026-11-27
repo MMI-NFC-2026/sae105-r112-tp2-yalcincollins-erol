@@ -1,6 +1,6 @@
 Nom : YALCIN COLLINS
 Prénom : Erol
-URL Netlify : https://zippy-blancmange-d76231.netlify.app/
+URL Netlify : https://cozy-sable-6b2f5d.netlify.app
 
 État initial : le bouton 🍔 ne fait rien, et la <nav> s'affiche en permanence sous le bouton (en double). On cherche à mettre en place un menu avec `popover`.
 
