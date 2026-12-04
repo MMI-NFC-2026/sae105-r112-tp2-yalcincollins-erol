@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cat 2 — Cat gallery</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="alternate" hreflang="fr" href="/fr/cats/chat-2.html">
+  <link rel="alternate" hreflang="en" href="/en/cats/chat-2.html">
+</head>
+
+<body>
+  <header class="site-header">
+    <button class="burger" type="button" popovertarget="menu" aria-label="Open the menu">
+      ☰
+    </button>
+    <nav class="menu" id="menu" popover aria-label="Main navigation">
+      <button class="menu__close burger burger--close" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Close the menu" autofocus>×</button>
+      <h4>Menu</h4>
+      <ul class="menu__list">
+        <li>
+          <a class="menu__link" href="../index.html">Cats</a>
+          <ul>
+            <li><a class="menu__link" href="chat-1.html">Cat 1</a></li>
+            <li><a class="menu__link" href="chat-2.html" aria-current="page">Cat 2</a></li>
+          </ul>
+        </li>
+        <li><a class="menu__link" href="../dogs/index.html">Dogs</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <nav class="language-switch" aria-label="Language">
+    <a class="language-switch__link" href="/fr/cats/chat-2.html" onclick="document.cookie = 'nf_lang=fr; path=/; SameSite=Strict'"><span class="language-switch__icon" aria-hidden="true">🌐</span>Français</a>
+  </nav>
+
+  <main class="gallery">
+    <h1>Cat 2 — Cat in the snow</h1>
+    <ul class="gallery__list">
+      <li class="card">
+        <a class="card__image-link" href="https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg" target="_blank" rel="noopener noreferrer">
+          <img class="media--fullwidth" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Felis_catus-cat_on_snow.jpg/960px-Felis_catus-cat_on_snow.jpg?utm_source=commons.wikimedia.org" alt="Domestic cat in the snow" loading="lazy">
+        </a>
+        <h2>Cat in the snow</h2>
+        <p>Photo: Von.grzanka — <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a></p>
+      </li>
+    </ul>
+    <p><a href="../index.html">Back to the cat gallery</a></p>
+  </main>
+</body>
+
+</html>

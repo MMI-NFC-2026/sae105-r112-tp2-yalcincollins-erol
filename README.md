@@ -1,6 +1,6 @@
-Nom :
-Prénom :
-URL Netlify :
+Nom : YALCIN COLLINS
+Prénom : Erol
+URL Netlify : https://cozy-sable-6b2f5d.netlify.app
 
 État initial : le bouton 🍔 ne fait rien, et la <nav> s'affiche en permanence sous le bouton (en double). On cherche à mettre en place un menu avec `popover`.
 
@@ -190,6 +190,14 @@ L'usage de la virgule permet de regrouper deux sélecteurs pour la même règle 
 **Verification** : affichez dans l'inspecteur (`⌥⌘I`) la palette de commande `⇧⌘P`
 
 - recherchez : `motion`
+
+# Langues et redirections
+
+Le site est disponible en français sous `/fr/` et en anglais sous `/en/`. Chaque page propose un lien vers sa traduction et déclare les deux versions avec `hreflang`.
+
+À la racine, `/_redirects` redirige vers la langue préférée du navigateur. Les liens de langue mémorisent le choix dans le cookie `nf_lang`; ce choix est prioritaire sur la langue du navigateur.
+
+Après publication sur Netlify, testez `/` avec différentes langues préférées dans les paramètres de Chrome. Suivez ensuite le lien vers l'autre langue, revenez à `/` et vérifiez que le cookie est pris en compte. Dans les paramètres de contenu du site ou la console (`document.cookie`), supprimez `nf_lang` et vérifiez que la préférence du navigateur s'applique de nouveau.
 
 # Compréhension
 
